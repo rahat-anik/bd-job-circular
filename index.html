@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BD Job Circular - চাকরির খবর | বাংলাদেশের সব চাকরির বিজ্ঞপ্তি</title>
+<meta name="description" content="বাংলাদেশের সরকারি ও বেসরকারি চাকরির সর্বশেষ বিজ্ঞপ্তি, পদসংখ্যা, আবেদনের শেষ তারিখ ও অফিসিয়াল আবেদনের লিংক এক জায়গায়।">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,'Noto Sans Bengali',sans-serif;background:#f6f8fb;color:#14243a}
+header{background:linear-gradient(135deg,#0b2a4a,#0e5a6d);color:#fff;padding:56px 20px 42px}
+.wrap{max-width:1040px;margin:0 auto}
+.badge{display:inline-block;background:#ffc928;color:#14243a;font-weight:700;padding:6px 14px;border-radius:999px;font-size:14px}
+h1{font-size:clamp(34px,6vw,56px);margin:18px 0 10px;line-height:1.15}
+.sub{color:#cfe3f2;font-size:18px;line-height:1.7;max-width:720px}
+.fb{display:inline-block;margin-top:20px;background:#1877f2;color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:12px}
+main{padding:28px 20px 60px}
+.search{width:100%;padding:16px 18px;font-size:17px;border:2px solid #d7e2ee;border-radius:14px;background:#fff}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 24px}
+.filters button{border:1px solid #c9d8e8;background:#fff;padding:9px 16px;border-radius:999px;cursor:pointer;font-size:15px}
+.filters button.active{background:#0b2a4a;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e1eaf3;border-radius:18px;padding:22px;box-shadow:0 4px 18px rgba(11,42,74,.06)}
+.org{color:#0e5a6d;font-weight:700;font-size:14px}
+.card h2{font-size:21px;line-height:1.45;margin:8px 0 14px}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.pill{background:#eef5fb;border-radius:999px;padding:6px 12px;font-size:14px}
+.pill.hot{background:#fff1d6;color:#8a5a00;font-weight:700}
+.apply{display:block;text-align:center;background:#0b2a4a;color:#fff;text-decoration:none;font-weight:700;padding:12px;border-radius:12px}
+.note{margin-top:34px;background:#fff8e6;border:1px solid #f0d48a;border-radius:14px;padding:18px;line-height:1.7}
+footer{padding:28px 20px;background:#0b2a4a;color:#cfe3f2;text-align:center}
+footer a{color:#ffc928}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<span class="badge">প্রতিদিন যাচাই করা চাকরির খবর</span>
+<h1>BD Job Circular<br>চাকরির খবর</h1>
+<p class="sub">বাংলাদেশের সরকারি ও বেসরকারি চাকরির সর্বশেষ বিজ্ঞপ্তি, পদসংখ্যা, আবেদনের শেষ তারিখ আর অফিসিয়াল আবেদনের লিংক — সব এক জায়গায়।</p>
+<a class="fb" href="https://www.facebook.com/chakrikhoborbd" target="_blank" rel="noopener">📘 Facebook Page ফলো করুন</a>
+</div></header>
+<main><div class="wrap">
+<input class="search" id="search" type="search" placeholder="🔍 প্রতিষ্ঠান বা পদের নাম লিখে খুঁজুন...">
+<div class="filters" id="filters">
+<button data-f="all" class="active">সব চাকরি</button>
+<button data-f="soon">শেষ তারিখ কাছে</button>
+<button data-f="big">বড় নিয়োগ (১০০+ পদ)</button>
+</div>
+<section class="grid" id="grid"></section>
+<div class="note">⚠️ আবেদনের আগে অবশ্যই অফিসিয়াল বিজ্ঞপ্তিতে যোগ্যতা, ফি ও শর্ত যাচাই করে নিন। এখানে দেওয়া প্রতিটি লিংক সংশ্লিষ্ট প্রতিষ্ঠানের অফিসিয়াল আবেদনের পেজে নিয়ে যাবে।</div>
+</div></main>
+<footer>BD Job Circular - চাকরির খবর • প্রতিদিনের আপডেট পেতে <a href="https://www.facebook.com/chakrikhoborbd" target="_blank" rel="noopener">Facebook Page</a> ফলো করুন</footer>
+<script>
+const jobs=[
+{org:"ডাক বিভাগ, কেন্দ্রীয় সার্কেল",title:"১৯ ক্যাটাগরিতে নিয়োগ",posts:490,deadline:"2026-12-30",link:"https://www.facebook.com/chakrikhoborbd"},
+{org:"স্বাস্থ্য প্রকৌশল অধিদপ্তর",title:"৬ ক্যাটাগরিতে নিয়োগ",posts:112,deadline:"2026-12-31",link:"https://www.facebook.com/chakrikhoborbd"},
+{org:"দুর্নীতি দমন কমিশন (ACC)",title:"৬ ক্যাটাগরিতে নিয়োগ",posts:159,deadline:"2026-12-31",link:"https://www.facebook.com/chakrikhoborbd"},
+{org:"বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS)",title:"১৭ ক্যাটাগরিতে নিয়োগ",posts:196,deadline:"2026-12-31",link:"https://www.facebook.com/chakrikhoborbd"},
+{org:"সিভিল সার্জনের কার্যালয়, যশোর",title:"স্বাস্থ্য সহকারীসহ ৯ ক্যাটাগরি (শুধু যশোর জেলা)",posts:199,deadline:"2026-12-31",link:"https://csjashore.teletalk.com.bd"},
+{org:"UCEP বাংলাদেশ",title:"প্রশিক্ষক, ১৭ ট্রেড",posts:53,deadline:"2026-12-31",link:"https://jobs.ucepbd.org"},
+{org:"বাংলাদেশ পানি উন্নয়ন বোর্ড (BWDB)",title:"৪ ক্যাটাগরিতে নিয়োগ",posts:879,deadline:"2027-01-04",link:"https://www.facebook.com/chakrikhoborbd"},
+{org:"সাধারণ বীমা কর্পোরেশন (SBC)",title:"৩ ক্যাটাগরিতে নিয়োগ",posts:199,deadline:"2027-01-05",link:"https://sbc.teletalk.com.bd"},
+{org:"ঢাকা উত্তর সিটি কর্পোরেশন (DNCC)",title:"পরিচ্ছন্নতাকর্মী (দৈনিক মজুরি, অস্থায়ী)",posts:1404,deadline:"2027-01-07",link:"https://dncc.gov.bd"},
+{org:"বাংলাদেশ ব্যাংক",title:"সহকারী পরিচালক (সাধারণ) — সময় বৃদ্ধি",posts:150,deadline:"2027-01-11",link:"https://erecruitment.bb.org.bd"},
+{org:"BRRI",title:"২১ ক্যাটাগরিতে নিয়োগ",posts:54,deadline:"2027-01-11",link:"https://brri.teletalk.com.bd"},
+{org:"ভূমি মন্ত্রণালয়",title:"সার্ভেয়ার, গ্রেড-১৪",posts:302,deadline:"2027-01-12",link:"https://minlandir.teletalk.com.bd"},
+{org:"LGED",title:"সার্ভেয়ারসহ ৩ ক্যাটাগরিতে নিয়োগ",posts:263,deadline:"2027-01-14",link:"https://lged.teletalk.com.bd"},
+{org:"বন অধিদপ্তর",title:"অফিস সহায়কসহ ৫ ক্যাটাগরিতে নিয়োগ",posts:345,deadline:"2027-01-14",link:"https://ccffd.teletalk.com.bd"},
+{org:"BITAC",title:"জুনিয়র টেকনিশিয়ানসহ ১৩ ক্যাটাগরিতে নিয়োগ",posts:69,deadline:"2027-01-14",link:"https://bitac.teletalk.com.bd"},
+{org:"বাংলাদেশ ব্যাংক",title:"সহকারী পরিচালক (গবেষণা)",posts:18,deadline:"2027-01-17",link:"https://erecruitment.bb.org.bd"},
+{org:"CIID",title:"সিপাইসহ ৯ ক্যাটাগরিতে নিয়োগ",posts:108,deadline:"2027-01-19",link:"https://ciid.teletalk.com.bd"},
+{org:"BPSC নন-ক্যাডার",title:"মিডওয়াইফ ৯১৪সহ নিয়োগ (আবেদন শুরু ৩০ ডিসেম্বর)",posts:1002,deadline:"2027-01-20",link:"https://bpsc.teletalk.com.bd"},
+{org:"BIWTA",title:"১৭ ক্যাটাগরিতে নিয়োগ",posts:138,deadline:"2027-01-20",link:"https://biwta.teletalk.com.bd"},
+{org:"UGC",title:"সহকারী সচিব/পরিচালকসহ ১৬ ক্যাটাগরি",posts:50,deadline:"2027-01-20",link:"https://ugc.gov.bd"},
+{org:"BIWTC",title:"নিরাপত্তা প্রহরী ও গাড়ি চালক",posts:132,deadline:"2027-01-28",link:"https://biwtc.teletalk.com.bd"}
+];
+const bn=n=>n.toLocaleString('bn-BD');
+const fmt=d=>new Date(d+'T23:59:59').toLocaleDateString('bn-BD',{day:'numeric',month:'long',year:'numeric'});
+let filter='all';
+function render(){
+  const q=document.getElementById('search').value.trim();
+  const today=new Date(); today.setHours(0,0,0,0);
+  const list=jobs.filter(j=>{
+    const days=Math.ceil((new Date(j.deadline+'T23:59:59')-today)/86400000);
+    if(days<0) return false;
+    if(filter==='soon'&&days>7) return false;
+    if(filter==='big'&&j.posts<100) return false;
+    return (j.org+j.title).includes(q);
+  }).sort((a,b)=>a.deadline.localeCompare(b.deadline));
+  document.getElementById('grid').innerHTML=list.length?list.map(j=>{
+    const days=Math.ceil((new Date(j.deadline+'T23:59:59')-today)/86400000);
+    return `<article class="card"><div class="org">${j.org}</div><h2>${j.title}</h2>
+    <div class="meta"><span class="pill">👥 ${bn(j.posts)} পদ</span>
+    <span class="pill ${days<=7?'hot':''}">⏰ শেষ: ${fmt(j.deadline)} (${bn(days)} দিন বাকি)</span></div>
+    <a class="apply" href="${j.link}" target="_blank" rel="noopener">অফিসিয়াল লিংকে আবেদন করুন</a></article>`;
+  }).join(''):'<p>কোনো চাকরি পাওয়া যায়নি। অন্য নাম লিখে খুঁজুন।</p>';
+}
+document.getElementById('search').addEventListener('input',render);
+document.getElementById('filters').addEventListener('click',e=>{
+  if(e.target.tagName!=='BUTTON')return;
+  document.querySelectorAll('#filters button').forEach(b=>b.classList.remove('active'));
+  e.target.classList.add('active'); filter=e.target.dataset.f; render();
+});
+render();
+</script>
+</body>
+</html>
